@@ -1,0 +1,45 @@
+{
+    "objects": [
+        {
+            "name": "Sponza",
+            "model": "../assets/models/main_sponza/NewSponza_Main_Zup_003.fbx",
+            "position": [0.0, 0.0, 0.0],
+            "rotation": [0.0, 0.0, 0.0],
+            "scale": [1.0, 1.0, 1.0]
+        }
+    ],
+
+    "sun": {
+        "direction": [0.0, 0.0, -1.0],
+        "color": [0.0, 0.0, 0.0],
+        "intensity": 0.0,
+        "enabled": false
+    },
+
+    "pointLights": [
+        {
+            "name": "Red Point Light",
+            "position": [2.0, 3.0, 1.0],
+            "color": [1.0, 0.0, 0.0],
+            "intensity": 5.0,
+            "range": 10.0,
+            "selectionRadius": 1.0,
+            "enabled": true
+        }
+    ],
+
+    "spotLights": [
+        {
+            "name": "White Spot Light",
+            "position": [0.0, 5.0, 0.0],
+            "rotation": [-90.0, 0.0, 0.0],
+            "color": [1.0, 0.95, 0.85],
+            "intensity": 10.0,
+            "range": 20.0,
+            "innerAngle": 15.0,
+            "outerAngle": 25.0,
+            "selectionRadius": 1.0,
+            "enabled": true
+        }
+    ]
+}
